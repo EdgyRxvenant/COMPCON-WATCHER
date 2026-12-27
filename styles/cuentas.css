@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800&family=Titillium+Web:wght@400;700&display=swap");
+.compcon-watcher .window-content{padding:0;overflow:hidden}
+.compcon-watcher .root{display:grid;grid-template:auto minmax(0,1fr)/90px minmax(0,1fr);height:100%;background:var(--bg);color:var(--t)}
+.compcon-watcher header{grid-column:1/-1;display:flex;align-items:center;gap:16px;padding:10px 16px;background:linear-gradient(115deg,var(--p) 55%,#161c1d 55%)}
+.compcon-watcher header>img{height:56px;width:56px;object-fit:contain;border:0}
+.compcon-watcher header>i{font-size:44px;color:#0c3c40}
+.compcon-watcher h1{margin:0;border:0;color:#000;font:800 28px "Big Shoulders Display",Signika,sans-serif;text-transform:uppercase;letter-spacing:2px}
+.compcon-watcher h1 em{font-style:normal;font-weight:400}
+.compcon-watcher .info{margin-left:auto;display:flex;gap:14px;color:#fff;font-weight:700}
+.compcon-watcher .info small{display:block;opacity:.6}
+.compcon-watcher nav{display:flex;flex-direction:column;background:var(--p);overflow:auto}
+.compcon-watcher nav button{flex-direction:column;height:auto;padding:12px 0;background:none;border:0;border-radius:0;color:#000}
+.compcon-watcher nav button.on{background:#fff}
+.compcon-watcher main{padding:16px;overflow:auto}
+.compcon-watcher .status{display:grid;grid-template-columns:1fr 2fr 1fr;gap:20px;height:100%}
+.compcon-watcher .side{display:grid;grid-template-rows:1fr 1fr;gap:16px;min-height:0}
+.compcon-watcher section{display:flex;flex-direction:column;min-height:0;border:1px solid var(--p)}
+.compcon-watcher h2{margin:0;padding:8px 12px;border:0;background:var(--p);color:#000;text-transform:uppercase;clip-path:polygon(0 0,88% 0,100% 100%,0 100%)}
+.compcon-watcher section>div{padding:10px;overflow:auto}
+.compcon-watcher h3{color:var(--t)}
+.compcon-watcher .pre{white-space:pre-wrap}
+.compcon-watcher progress{display:block;width:100%;accent-color:var(--p)}
+.compcon-watcher .row{justify-content:space-between;margin-bottom:4px;background:#2a3033;color:#fff}
+.compcon-watcher .row.on{outline:2px solid var(--p)}
+.compcon-watcher .pilots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.compcon-watcher .card{flex-direction:column;height:auto;padding:8px;background:#161c1d;border:1px solid var(--p);color:var(--t)}
+.compcon-watcher .card img{width:100%;aspect-ratio:1;object-fit:cover;border:0}
+.compcon-watcher .window-header{background:#161c1d}
+.compcon-watcher .window-title{font:600 16px "Big Shoulders Display",sans-serif}
+.compcon-watcher .root{position:relative;font-family:"Titillium Web",sans-serif;grid-template:96px minmax(0,1fr)/88px minmax(0,1fr)}
+.compcon-watcher canvas{position:absolute;left:88px;top:96px;width:calc(100% - 88px);height:calc(100% - 96px);pointer-events:none}
+.compcon-watcher nav,.compcon-watcher main{position:relative;z-index:1}
+.compcon-watcher header{position:relative;padding:0 20px;background:linear-gradient(130deg,var(--p) 0 44%,transparent 44% 45.5%,var(--p) 45.5% 47.5%,transparent 47.5%),#161c1d}
+.compcon-watcher h1{font:800 34px/1 "Big Shoulders Display",sans-serif;border-bottom:1px solid #000}
+.compcon-watcher h4{margin:4px 0 0;color:#000;font:600 20px "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.compcon-watcher header video{margin-left:auto;width:84px;height:84px;border:0}
+.compcon-watcher .info{margin-left:0;font:800 18px "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.compcon-watcher .info small{font-size:11px;letter-spacing:2px}
+.compcon-watcher nav button{font:600 13px "Titillium Web",sans-serif;text-transform:uppercase;gap:4px}
+.compcon-watcher nav img{width:44px;height:44px;border:0}
+.compcon-watcher main{padding:36px 30px}
+.compcon-watcher section{background:#161c1dcc}
+.compcon-watcher h2{font:800 26px/1.3 "Big Shoulders Display",sans-serif;letter-spacing:2px;white-space:nowrap}
+.compcon-watcher nav button{flex:0 0 auto}
+.compcon-watcher main button{display:inline-flex;width:auto;margin:2px;background:var(--p);color:#000;border:0}
+.compcon-watcher main button.card,.compcon-watcher main button.row{display:flex;background:#161c1d;color:var(--t)}
+.compcon-watcher main button.row{width:100%}
+.compcon-watcher main button.on{outline:2px solid #fff}
+.compcon-watcher .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:12px 0}
+.compcon-watcher article{background:#161c1de6;border:1px solid var(--p);padding:12px}
+.compcon-watcher article>img{width:100%;height:140px;object-fit:contain;border:0}
+.compcon-watcher .bank{border:3px solid #d33;color:#ff6b6b;padding:8px;font-weight:700;text-transform:uppercase}
