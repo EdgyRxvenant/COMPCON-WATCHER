@@ -1,0 +1,27 @@
+{
+  "id": "compcon-watcher",
+  "title": "COMPCON Watcher",
+  "version": "0.4.0",
+  "description": "Briefing del westmarch. Look inspirado en lancer-briefings (MIT, Kuenaimaku).",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "lancer",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/cuentas.css"
+  ],
+  "url": "https://github.com/EdgyRxvenant/COMPCON-WATCHER",
+  "manifest": "https://github.com/EdgyRxvenant/COMPCON-WATCHER/releases/latest/download/module.json",
+  "download": "https://github.com/EdgyRxvenant/COMPCON-WATCHER/releases/download/v0.4.0/module.zip"
+}
