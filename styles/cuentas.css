@@ -50,3 +50,43 @@
 .compcon-watcher article{background:#161c1de6;border:1px solid var(--p);padding:12px}
 .compcon-watcher article>img{width:100%;height:140px;object-fit:contain;border:0}
 .compcon-watcher .bank{border:3px solid #d33;color:#ff6b6b;padding:8px;font-weight:700;text-transform:uppercase}
+
+.compcon-watcher-dlg .window-content{max-height:80vh;overflow-y:auto}
+.compcon-watcher .root{font-family:var(--fb,"Titillium Web"),sans-serif}
+.compcon-watcher .root button{font-family:var(--fb,"Titillium Web"),sans-serif}
+.compcon-watcher .root h1,.compcon-watcher .root h2,.compcon-watcher .root h3,.compcon-watcher .root h4,.compcon-watcher .root .info{font-family:var(--ft,"Big Shoulders Display"),sans-serif}
+.compcon-watcher .root header h1,.compcon-watcher .root header h4{color:var(--tt,#000);border-color:var(--tt,#000)}
+.compcon-watcher header .planet{margin-left:auto;width:84px;height:84px;border:0;object-fit:contain}
+.compcon-watcher .pilots[hidden]{display:none}
+.compcon-watcher .box{border:1px solid var(--p);margin:12px 0;padding:8px;min-height:120px}
+.compcon-watcher .box>div{display:flex;flex-wrap:wrap;gap:10px}
+.compcon-watcher .npc{width:140px}
+.compcon-watcher .root .npc>button{display:flex;flex-direction:column;width:100%;height:auto;padding:6px}
+.compcon-watcher .npc img{width:100%;height:110px;object-fit:contain;border:0}
+.compcon-watcher .market{display:grid;grid-template-columns:minmax(160px,1fr) 2fr;gap:20px;align-items:start}
+.compcon-watcher .market aside img{width:100%;border:1px solid var(--p)}
+.compcon-watcher details{border:1px solid var(--p);background:#161c1de6;padding:8px;margin-bottom:6px}
+.compcon-watcher summary{display:flex;align-items:center;gap:10px;cursor:pointer}
+.compcon-watcher summary img{width:44px;height:44px;object-fit:contain;border:0}
+.compcon-watcher summary span{margin-left:auto}
+.compcon-watcher .status{grid-template-columns:1fr 2fr}
+.compcon-watcher .toggle{display:flex;justify-content:flex-end;gap:8px;margin-bottom:12px}
+.compcon-watcher .root .toggle button{font-size:18px;padding:8px 24px;min-height:42px}
+.compcon-watcher .pilots{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.compcon-watcher .flip{display:grid}
+.compcon-watcher .flip>.card{grid-area:1/1}
+.compcon-watcher .root .card{width:100%;min-width:0;height:100%;justify-content:flex-start;white-space:normal;overflow-wrap:anywhere}
+.compcon-watcher .root .card.off{visibility:hidden}
+.compcon-watcher .card img{object-fit:contain;flex:0 0 auto}
+.compcon-watcher .members{display:flex;flex-wrap:wrap;gap:8px}
+.compcon-watcher .members figure{margin:0;width:90px;text-align:center}
+.compcon-watcher .members img{width:90px;height:90px;object-fit:contain}
+.compcon-watcher article summary{flex-direction:column}
+.compcon-watcher article summary>img{width:100%;height:140px}
+.compcon-watcher article summary span{margin:0}
+.compcon-watcher .flip{background:#161c1d;border:1px solid var(--p)}
+.compcon-watcher .root .flip>.card{background:none;border:0;opacity:1;transition:opacity .8s,visibility .8s}
+.compcon-watcher .root .flip>.card.off{opacity:0;visibility:hidden}
+.compcon-watcher .pc{display:flex;flex-direction:column;gap:4px}
+.compcon-watcher .pc>:first-child{flex:1}
+.compcon-watcher .pc>:last-child{display:flex;flex-wrap:wrap;justify-content:center}
